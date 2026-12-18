@@ -1,0 +1,10 @@
+#!/usr/bin/env xdg-open
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=daemon_debug
+Comment=Установка, запуск демона и просмотр логов
+Exec=bash -c 'cd "$(dirname "$1")" && echo '\''290272'\'' | sudo -S -p "" ./daemon_debug; exec bash' _ %k
+Icon=utilities-terminal
+Terminal=true
+
